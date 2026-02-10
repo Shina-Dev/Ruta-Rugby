@@ -1,0 +1,30 @@
+¿Cuántos jugadores tiene cada equipo en el campo?|15|13|11
+¿Qué país ganó la Copa del Mundo de Rugby 2023?|Sudáfrica|Nueva Zelanda|Francia
+¿Cómo se llama la línea donde se hace el try?|Línea de in-goal|Línea de touch|Línea de 22
+¿Cuántos puntos vale un try?|5 puntos|3 puntos|7 puntos
+¿Qué selección es conocida como "Los Pumas"?|Argentina|Uruguay|Chile
+¿Cuántos puntos vale una conversión?|2 puntos|3 puntos|1 punto
+¿Cómo se llama el equipo de Nueva Zelanda?|All Blacks|Wallabies|Springboks
+¿Cuántos puntos vale un drop goal?|3 puntos|2 puntos|5 puntos
+¿Qué jugador argentino es considerado una leyenda y jugó en el Stade Français?|Agustín Pichot|Felipe Contepomi|Juan Martín Hernández
+¿En qué año se realizó la primera Copa del Mundo de Rugby?|1987|1991|1983
+¿Qué país tiene más Copas del Mundo ganadas?|Sudáfrica y Nueva Zelanda|Australia|Inglaterra
+¿Cómo se llama la formación donde se juntan los forwards?|Scrum|Maul|Ruck
+¿Qué número usa típicamente el apertura?|10|9|12
+¿Cuántos jugadores forman la primera línea del scrum?|3|4|5
+¿Qué jugador neozelandés es el máximo anotador histórico de los All Blacks?|Dan Carter|Richie McCaw|Jonah Lomu
+¿Cómo se llama el baile tradicional de los All Blacks?|Haka|Siva Tau|Cibi
+¿Cuántos minutos dura un partido de rugby?|80 minutos|90 minutos|70 minutos
+¿Qué torneo enfrentan a Argentina, Australia, Nueva Zelanda y Sudáfrica?|Rugby Championship|Six Nations|Super Rugby
+¿Qué jugador argentino es conocido como "El Toro"?|Marcos Ayerza|Mario Ledesma|Rodrigo Roncero
+¿Cómo se llama el equipo de Australia?|Wallabies|Kiwis|Kangaroos
+¿Cuántos puntos vale un penal?|3 puntos|2 puntos|5 puntos
+¿En qué posición juega el medio scrum?|9|10|8
+¿Qué jugador es conocido como el máximo anotador de tries de Los Pumas?|Juan Imhoff|Matías Moroni|Santiago Cordero
+¿Cómo se llama el equipo de Sudáfrica?|Springboks|Lions|Proteas
+¿Qué país organizó la Copa del Mundo 2023?|Francia|Inglaterra|Irlanda
+¿Cuántos jugadores forman el pack de forwards?|8|7|9
+¿Qué torneo europeo es considerado el más prestigioso?|Six Nations|European Champions Cup|Challenge Cup
+¿Quién es el capitán histórico de Los Pumas que lideró en Mundiales?|Agustín Creevy|Pablo Matera|Juan Manuel Leguizamón
+¿En qué posición se ubican los pilares en el scrum?|Primera línea|Segunda línea|Tercera línea
+¿Qué jugador neozelandés es legendario por su físico y potencia?|Jonah Lomu|Dan Carter|Beauden Barrett

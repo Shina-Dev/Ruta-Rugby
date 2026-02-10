@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1832eb7490fedc0419a5e7a13b80fafb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - textoPregunta: {instanceID: 0}
+  - panelTerminado: {instanceID: 0}
+  - textoTerminado: {instanceID: 0}
+  - archivoPreguntas: {fileID: 4900000, guid: a7a2d68ec62176b48888f5cdbbf5993e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
